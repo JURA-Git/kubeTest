@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: ser-nginx
+spec:
+  clusterIP: 10.99.0.1
+  selector:
+    app: nginx # 
+  ports:
+  - protocol: TCP 
+    port: 80 # cluster Port
+    targetPort: 80 #container Port

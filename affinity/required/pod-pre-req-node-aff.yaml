@@ -1,0 +1,33 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: with-affinity-anti-affinity-1
+spec:
+  affinity:
+    nodeAffinity:
+      requiredDuringSchedulingIgnoredDuringExecution:
+        nodeSelectorTerms:
+        - matchExpressions:
+          - key: requiredkey
+            operator: In
+            values:
+            - worknodereqkey
+      preferredDuringSchedulingIgnoredDuringExecution:
+      - weight: 1
+        preference:
+          matchExpressions:
+          - key: preferredkey
+            operator: In
+            values:
+            - worknodereqkey2
+      - weight: 50
+        preference:
+          matchExpressions:
+          - key: preferredkey
+            operator: In
+            values:
+            - worknodereqkey3
+  containers:
+  - name: nginx
+    image: nginx
+    imagePullPolicy: IfNotPresent

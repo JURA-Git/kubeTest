@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: dep-nginx
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      test: label-nginx
+  template:
+    metadata:
+      labels:
+        test: label-nginx
+    spec:
+      containers:
+      - name: container-nginx
+        image: nginx:1.14
+        ports:
+        - containerPort: 80
+

@@ -1,0 +1,961 @@
+apiVersion: v1
+entries:
+  brigade:
+  - apiVersion: v1
+    appVersion: v1.5.0
+    created: "2021-11-30T18:55:22.028534713Z"
+    dependencies:
+    - condition: kashti.enabled
+      name: kashti
+      repository: https://brigadecore.github.io/charts
+      version: 0.7.0
+    - condition: brigade-github-app.enabled
+      name: brigade-github-app
+      repository: https://brigadecore.github.io/charts
+      version: 0.8.0
+    - alias: gw
+      condition: gw.enabled
+      name: brigade-github-oauth
+      repository: https://brigadecore.github.io/charts
+      version: 0.4.0
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 51368ebf560d96091e2ba7eb4190c242e9410653b10077184277262a76fa51d5
+    name: brigade
+    urls:
+    - brigade-1.10.0.tgz
+    version: 1.10.0
+  - apiVersion: v1
+    appVersion: v1.4.0
+    created: "2021-11-30T16:58:10.955900308Z"
+    dependencies:
+    - condition: kashti.enabled
+      name: kashti
+      repository: https://brigadecore.github.io/charts
+      version: 0.7.0
+    - condition: brigade-github-app.enabled
+      name: brigade-github-app
+      repository: https://brigadecore.github.io/charts
+      version: 0.8.0
+    - alias: gw
+      condition: gw.enabled
+      name: brigade-github-oauth
+      repository: https://brigadecore.github.io/charts
+      version: 0.4.0
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: b8ef397c46788cc3e2b093e0085c95e177bb4fa414493162947a1727e4c0be4c
+    name: brigade
+    urls:
+    - brigade-1.9.0.tgz
+    version: 1.9.0
+  - apiVersion: v1
+    appVersion: v1.4.0
+    created: "2021-01-26T19:22:47.911591777Z"
+    dependencies:
+    - condition: kashti.enabled
+      name: kashti
+      repository: https://brigadecore.github.io/charts
+      version: 0.6.0
+    - condition: brigade-github-app.enabled
+      name: brigade-github-app
+      repository: https://brigadecore.github.io/charts
+      version: 0.7.1
+    - alias: gw
+      condition: gw.enabled
+      name: brigade-github-oauth
+      repository: https://brigadecore.github.io/charts
+      version: 0.3.0
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 21e2f503d203403c002d9f5e01ddddd5f3deecf05ee0e765aa55df02de9b02bc
+    name: brigade
+    urls:
+    - brigade-1.8.0.tgz
+    version: 1.8.0
+  - apiVersion: v1
+    appVersion: v1.4.0
+    created: "2020-11-06T18:19:58.138006183Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: f313d729512ac5fd04deff3291f0ea98877edd8026b9ce8d4cb4e9330e2d04b1
+    name: brigade
+    urls:
+    - brigade-1.7.1.tgz
+    version: 1.7.1
+  - apiVersion: v1
+    appVersion: v1.4.0
+    created: "2020-11-02T15:52:51.482499442Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 43710a0db163cf3482835158e326aec5d4c3a66b130ea8d9a6cf8003c1671b2e
+    name: brigade
+    urls:
+    - brigade-1.7.0.tgz
+    version: 1.7.0
+  - apiVersion: v1
+    appVersion: v1.4.0
+    created: "2020-07-13T21:13:15.306572924Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 3b92196fb7a2ff976d2aa9b30fb56c2cda59f50ab40a8411520b33efe5e9dab7
+    name: brigade
+    urls:
+    - brigade-1.6.1.tgz
+    version: 1.6.1
+  - apiVersion: v1
+    appVersion: v1.4.0
+    created: "2020-05-01T17:00:42.60964389Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 5b5564fafe53636587ff55e0dd2598b6c10cf916ded40a2cdd3a6f2fbf70735e
+    name: brigade
+    urls:
+    - brigade-1.6.0.tgz
+    version: 1.6.0
+  - apiVersion: v1
+    appVersion: v1.3.0
+    created: "2020-02-12T15:21:52.878175654Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 643169105a8e46cf943964d00e752017fc35e41e906a42bf21dd2202e3a28d0f
+    name: brigade
+    urls:
+    - brigade-1.5.0.tgz
+    version: 1.5.0
+  - apiVersion: v1
+    appVersion: v1.2.1
+    created: "2020-01-06T23:24:27.939427019Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: e0788d6552ed970a7713b2f0c9ec5a1b34db718e1b061c31cd0de9aa9d85f735
+    name: brigade
+    urls:
+    - brigade-1.4.3.tgz
+    version: 1.4.3
+  - apiVersion: v1
+    appVersion: v1.2.1
+    created: "2019-11-26T19:22:31.140904731Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 23ebd3251a0c430bc399ae6e70aa023672479dd156310de4ce3310acef8225c2
+    name: brigade
+    urls:
+    - brigade-1.4.2.tgz
+    version: 1.4.2
+  - apiVersion: v1
+    appVersion: v1.2.1
+    created: "2019-11-25T19:04:36.907260832Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 95cd33b5197efe3225fe4db523a745a92c9ec5b75c2742d45147711ca0cb0bf4
+    name: brigade
+    urls:
+    - brigade-1.4.1.tgz
+    version: 1.4.1
+  - apiVersion: v1
+    appVersion: v1.2.1
+    created: "2019-11-25T17:41:12.854406749Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: a13d202449ef21ea1c3c62a2c3df9a2d78dd6a6c6c38aa50ec342d698b0f49f5
+    name: brigade
+    urls:
+    - brigade-1.4.0.tgz
+    version: 1.4.0
+  - apiVersion: v1
+    appVersion: v1.2.1
+    created: "2019-11-05T21:45:38.462943812Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 0961cae00fb1c692df941939daef0379cd4fdad751f7656f06c0f5d156e21265
+    name: brigade
+    urls:
+    - brigade-1.3.2.tgz
+    version: 1.3.2
+  - apiVersion: v1
+    appVersion: v1.2.1
+    created: "2019-10-11T20:44:00.825459757Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 1bd9f98f853c54abd317012d514da36f85a47a1d231679deaac8adb43c050b8c
+    name: brigade
+    urls:
+    - brigade-1.3.1.tgz
+    version: 1.3.1
+  - apiVersion: v1
+    appVersion: v1.2.0
+    created: "2019-09-04T00:28:30.553930334Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: f752ca3e03a49b0cada1fc0dc935e796946d444e83c912d993d2780ce8eb5512
+    name: brigade
+    urls:
+    - brigade-1.3.0.tgz
+    version: 1.3.0
+  - apiVersion: v1
+    appVersion: v1.2.0-beta.2
+    created: "2019-08-29T23:17:30.582856749Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 4c36ed1b43df7b78153f4ca2bfbe539fdaaf0389d6f904fd0458f6c2b0e934b7
+    name: brigade
+    urls:
+    - brigade-1.3.0-beta.3.tgz
+    version: 1.3.0-beta.3
+  - apiVersion: v1
+    appVersion: v1.2.0-beta.1
+    created: "2019-08-16T23:18:25.758411269Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: f41227a5f1f0a754d85815ed80296be7634bdf8b18eac1710cbefac122de96c7
+    name: brigade
+    urls:
+    - brigade-1.3.0-beta.2.tgz
+    version: 1.3.0-beta.2
+  - apiVersion: v1
+    appVersion: v1.2.0-beta.1
+    created: "2019-08-16T20:46:20.231564919Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 5e656d71b7b8a5d7f307412cc7ed6b1a9434d2b3c7622791c1b79d42f081c078
+    name: brigade
+    urls:
+    - brigade-1.3.0-beta.1.tgz
+    version: 1.3.0-beta.1
+  - apiVersion: v1
+    appVersion: v1.1.0
+    created: "2019-07-30T19:34:28.490023361Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: aa284adb8abd3e172353381ae203dda098d8f52829e92478b5770e9c16a24dd1
+    name: brigade
+    urls:
+    - brigade-1.2.0.tgz
+    version: 1.2.0
+  - apiVersion: v1
+    appVersion: v1.1.0
+    created: "2019-06-19T23:14:18.882728845Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: eaad35a4ffd0a65bb16f81d1362980fafb7650af32acbebb8806efeea15a96ac
+    name: brigade
+    urls:
+    - brigade-1.1.0.tgz
+    version: 1.1.0
+  - apiVersion: v1
+    appVersion: v1.0.0
+    created: "2019-05-16T17:33:36.716874769Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 50a8b69b2cc9de4a0973023052383ec7a88464684c6d353e4b7981a0c8a5c1b0
+    name: brigade
+    urls:
+    - brigade-1.0.0.tgz
+    version: 1.0.0
+  - apiVersion: v1
+    appVersion: v0.20.0
+    created: "2019-02-25T20:27:50.751757443Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: d660a468f9c64976f0439e7377a72402d22e0a2d364a95015bc093b2de3b5f62
+    name: brigade
+    urls:
+    - brigade-0.21.0.tgz
+    version: 0.21.0
+  - apiVersion: v1
+    appVersion: v0.20.0
+    created: "2019-02-25T20:27:50.750681643Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 2d4a65289f1fc1d4cf5f56b4007a566e5712ebc39d35a1bca823382906d19d4a
+    name: brigade
+    urls:
+    - brigade-0.20.0.tgz
+    version: 0.20.0
+  - apiVersion: v1
+    appVersion: v0.19.0
+    created: "2019-02-25T20:27:50.749688743Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 78ddc37353461cd7e7a1ba1fd8235cf18b299cc7073f38ac0dcd53ef2246359e
+    name: brigade
+    urls:
+    - brigade-0.19.5.tgz
+    version: 0.19.5
+  - apiVersion: v1
+    appVersion: v0.19.0
+    created: "2019-02-25T20:27:50.748921543Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: b82b921b00e861dbedbfa729ccd6a323e8cfaee92d7dc7a7469f3bdde448842a
+    name: brigade
+    urls:
+    - brigade-0.19.4.tgz
+    version: 0.19.4
+  - apiVersion: v1
+    appVersion: v0.19.0
+    created: "2019-02-25T20:27:50.748171343Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 54227906d1f73a2c7123a9e99b64a0745b4eacc04a16ef69ab8fbb730711a31e
+    name: brigade
+    urls:
+    - brigade-0.19.3.tgz
+    version: 0.19.3
+  - apiVersion: v1
+    appVersion: v0.19.0
+    created: "2019-02-25T20:27:50.747444443Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: b006d4b0ee52d0a74abdec4f825bdccdb50f6f2daeec2f21205daea7717af3c4
+    name: brigade
+    urls:
+    - brigade-0.19.2.tgz
+    version: 0.19.2
+  - apiVersion: v1
+    appVersion: v0.19.0
+    created: "2019-02-25T20:27:50.746833043Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 7a80f890ff14cfa64477b465450ca51c534beb6f067923175c3f265741474df9
+    name: brigade
+    urls:
+    - brigade-0.19.1.tgz
+    version: 0.19.1
+  - apiVersion: v1
+    appVersion: v0.19.0
+    created: "2019-02-25T20:27:50.745787542Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 4fc9dfbf7426ec8f35b3295197452a135b0e4d7f22f3b82fc898550076750702
+    name: brigade
+    urls:
+    - brigade-0.19.0.tgz
+    version: 0.19.0
+  - apiVersion: v1
+    appVersion: v0.18.0
+    created: "2019-02-25T20:27:50.745212242Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 8adf138f0c9123da535794301cdd0cf7a26ba69673cc9cb3674e17e36a62aeb5
+    name: brigade
+    urls:
+    - brigade-0.18.0.tgz
+    version: 0.18.0
+  - apiVersion: v1
+    appVersion: v0.17.0
+    created: "2019-02-25T20:27:50.744725142Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: d1f0f0c673fb7ca9350e0ce7d2f33e4e2194fa73efdcf9012b1aac331263decc
+    name: brigade
+    urls:
+    - brigade-0.17.0.tgz
+    version: 0.17.0
+  - apiVersion: v1
+    appVersion: v0.16.0
+    created: "2019-02-25T20:27:50.744239342Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 67b1954fd956973e960e21612cd7e40dacf7a65dcef5e752e3f7be8840cefe50
+    name: brigade
+    urls:
+    - brigade-0.16.0.tgz
+    version: 0.16.0
+  - apiVersion: v1
+    appVersion: v0.15.0
+    created: "2019-02-25T20:27:50.743724642Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 892173390fe6be0e9054525c69acc15c49841c97bb715a08e21548645e6ce02e
+    name: brigade
+    urls:
+    - brigade-0.15.0.tgz
+    version: 0.15.0
+  - apiVersion: v1
+    appVersion: v0.14.0
+    created: "2019-02-25T20:27:50.743109142Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 1c15aa023a8e3d33efb0c6239318e1d956d714d5f23616d0a68a67993b411820
+    name: brigade
+    urls:
+    - brigade-0.14.0.tgz
+    version: 0.14.0
+  - apiVersion: v1
+    appVersion: v0.13.1
+    created: "2019-02-25T20:27:50.742142642Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 11869f3ea5d093098f859bbdc171be960f73bf5054bdf6a8aa086c3d69495f75
+    name: brigade
+    urls:
+    - brigade-0.13.1.tgz
+    version: 0.13.1
+  - apiVersion: v1
+    appVersion: v0.13.0
+    created: "2019-02-25T20:27:50.741570542Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 86acb511ffd5083e4957479f608411e711eaa1d0ca3da8a50e67a523f2a7a871
+    name: brigade
+    urls:
+    - brigade-0.13.0.tgz
+    version: 0.13.0
+  - apiVersion: v1
+    appVersion: v0.12.0
+    created: "2019-02-25T20:27:50.741075942Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 90e1cdef4303e39fb105c3a0f745a2d802bb44deaffa29f9c25933fcd53ab262
+    name: brigade
+    urls:
+    - brigade-0.12.0.tgz
+    version: 0.12.0
+  - apiVersion: v1
+    appVersion: v0.11.0
+    created: "2019-02-25T20:27:50.740520442Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 40bc429edc50b66cd8ab51f419d0652b51d2aed5804fc2769b781b833168c582
+    name: brigade
+    urls:
+    - brigade-0.11.0.tgz
+    version: 0.11.0
+  - apiVersion: v1
+    appVersion: v0.10.0
+    created: "2019-02-25T20:27:50.739916542Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 16d6257160bb2d918a177fe8a6bc2fea97503360e79f3038052d29a7ffa1db0a
+    name: brigade
+    urls:
+    - brigade-0.10.0.tgz
+    version: 0.10.0
+  - apiVersion: v1
+    appVersion: v0.9.0
+    created: "2019-02-25T20:27:50.755478644Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: c412e81afb4d412ce13390552d8d13bc8844138801e75a3b135fb368513e4fc0
+    name: brigade
+    urls:
+    - brigade-0.9.0.tgz
+    version: 0.9.0
+  - apiVersion: v1
+    appVersion: v0.8.0
+    created: "2019-02-25T20:27:50.754973844Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 60a1094cea6fb6d6446e831e6709a87a8cd1e5ae61aff79508244fda07b526fd
+    name: brigade
+    urls:
+    - brigade-0.8.0.tgz
+    version: 0.8.0
+  - apiVersion: v1
+    appVersion: v0.7.0
+    created: "2019-02-25T20:27:50.754464644Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 9eba7bb5f2ec83ebf6b56a58773ecf7d5d9f0bb04b54c8775b06f031d452c956
+    name: brigade
+    urls:
+    - brigade-0.7.0.tgz
+    version: 0.7.0
+  - apiVersion: v1
+    appVersion: v0.6.0
+    created: "2019-02-25T20:27:50.753791044Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 1c8ab3ee88a99c6e5cd5fc91bf645d1a267634b7bc73fe03e0f4b9775c1aae0c
+    name: brigade
+    urls:
+    - brigade-0.6.0.tgz
+    version: 0.6.0
+  - apiVersion: v1
+    appVersion: v0.5.0
+    created: "2019-02-25T20:27:50.753436744Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 515903c641fd1bc720db8d32c1e37d9550b5144b426c61805a953eada012ac53
+    name: brigade
+    urls:
+    - brigade-0.5.0.tgz
+    version: 0.5.0
+  - apiVersion: v1
+    appVersion: v0.4.0
+    created: "2019-02-25T20:27:50.753116943Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 13a89ce5c3d78558ed9d318bed188f117fe0383570ab68d6d9cdd2b1ee76434b
+    name: brigade
+    urls:
+    - brigade-0.4.0.tgz
+    version: 0.4.0
+  - apiVersion: v1
+    appVersion: v0.3.0
+    created: "2019-02-25T20:27:50.752783743Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 75369780f6354af84cef79e1c2baa386f2862c149ac779edb0cbcc5b65c690ed
+    name: brigade
+    urls:
+    - brigade-0.3.1.tgz
+    version: 0.3.1
+  - apiVersion: v1
+    created: "2019-02-25T20:27:50.752457343Z"
+    description: Brigade provides event-driven scripting of Kubernetes pipelines.
+    digest: 2e8d80d6a029b52e6412cf6931fc0622f98aca6f62666ab759158c415a6d0eb8
+    name: brigade
+    urls:
+    - brigade-0.3.0.tgz
+    version: 0.3.0
+  - apiVersion: v1
+    created: "2019-02-25T20:27:50.749972843Z"
+    description: A Helm chart for Kubernetes
+    digest: 840b801a258a070bbcb6ff0ea7194202f6db2b40a9a10ff28fef5de9c1813b20
+    name: brigade
+    urls:
+    - brigade-0.2.0.tgz
+    version: 0.2.0
+  brigade-github-app:
+  - apiVersion: v1
+    appVersion: v0.4.1
+    created: "2021-11-30T03:51:16.700284616Z"
+    description: The Brigade GitHub App, an advanced gateway for GitHub
+    digest: 266a2c142dcdd59a44dfad66693693df24802d33eec8ebbdf7a223e4859f0a2c
+    name: brigade-github-app
+    sources:
+    - https://github.com/brigadecore/brigade-github-app
+    urls:
+    - brigade-github-app-0.8.0.tgz
+    version: 0.8.0
+  - apiVersion: v1
+    appVersion: v0.4.1
+    created: "2020-07-10T20:39:17.752613643Z"
+    description: The Brigade GitHub App, an advanced gateway for GitHub
+    digest: fe51340e13dfc50a9f1dea40df465654dfc2d3d236d1709764ab3144fabbf9d9
+    name: brigade-github-app
+    sources:
+    - https://github.com/brigadecore/brigade-github-app
+    urls:
+    - brigade-github-app-0.7.1.tgz
+    version: 0.7.1
+  - apiVersion: v1
+    appVersion: v0.4.0
+    created: "2020-05-01T16:04:40.931008524Z"
+    description: The Brigade GitHub App, an advanced gateway for GitHub
+    digest: c53968ee6e33648541e125723ce8c30fc766d4205404246850e5f22c046ee8ec
+    name: brigade-github-app
+    sources:
+    - https://github.com/brigadecore/brigade-github-app
+    urls:
+    - brigade-github-app-0.7.0.tgz
+    version: 0.7.0
+  - apiVersion: v1
+    appVersion: v0.3.0
+    created: "2020-02-11T23:58:37.896646629Z"
+    description: The Brigade GitHub App, an advanced gateway for GitHub
+    digest: 7233be895be55f21a32390159165a3de866d8b4a0188a864075d63c8819035be
+    name: brigade-github-app
+    sources:
+    - https://github.com/brigadecore/brigade-github-app
+    urls:
+    - brigade-github-app-0.6.0.tgz
+    version: 0.6.0
+  - apiVersion: v1
+    appVersion: v0.2.1
+    created: "2020-01-07T17:44:14.050762182Z"
+    description: The Brigade GitHub App, an advanced gateway for GitHub
+    digest: 2cedc3186bbafb0f0c9f2f9075da2e7c24a084e2f83a216881083cacecb13bc9
+    name: brigade-github-app
+    sources:
+    - https://github.com/brigadecore/brigade-github-app
+    urls:
+    - brigade-github-app-0.5.1.tgz
+    version: 0.5.1
+  - apiVersion: v1
+    appVersion: v0.2.1
+    created: "2019-11-25T17:19:11.415202203Z"
+    description: The Brigade GitHub App, an advanced gateway for GitHub
+    digest: f998dacf3cde1cdc680aae5c334ff5d26d1a8e89c405d8b024ee1773727e0c07
+    name: brigade-github-app
+    sources:
+    - https://github.com/brigadecore/brigade-github-app
+    urls:
+    - brigade-github-app-0.5.0.tgz
+    version: 0.5.0
+  - apiVersion: v1
+    appVersion: v0.2.1
+    created: "2019-11-18T18:40:04.536116506Z"
+    description: The Brigade GitHub App, an advanced gateway for GitHub
+    digest: 05411f94c2875ab2cf053d632e41a85a554df1b0241a4c158a05fc96efb03cf8
+    name: brigade-github-app
+    sources:
+    - https://github.com/brigadecore/brigade-github-app
+    urls:
+    - brigade-github-app-0.4.2.tgz
+    version: 0.4.2
+  - apiVersion: v1
+    appVersion: v0.2.1
+    created: "2019-08-16T23:11:16.047652638Z"
+    description: The Brigade GitHub App, an advanced gateway for GitHub
+    digest: 96d30b489b2c6ad1570d7de2faf8ebcc5b6f206a0de9cf24672edd9d7332bc41
+    name: brigade-github-app
+    sources:
+    - https://github.com/brigadecore/brigade-github-app
+    urls:
+    - brigade-github-app-0.4.1.tgz
+    version: 0.4.1
+  - apiVersion: v1
+    appVersion: v0.2.0
+    created: "2019-08-14T22:59:43.387850022Z"
+    description: The Brigade GitHub App, an advanced gateway for GitHub
+    digest: 8d5bbe3e013534029cadbc6e68a9f41e34bfcb72cc39509cdd0a51ae1b6a1a06
+    name: brigade-github-app
+    sources:
+    - https://github.com/brigadecore/brigade-github-app
+    urls:
+    - brigade-github-app-0.4.0.tgz
+    version: 0.4.0
+  - apiVersion: v1
+    appVersion: v0.1.0
+    created: "2019-06-19T16:42:17.539632076Z"
+    description: The Brigade GitHub App, an advanced gateway for GitHub
+    digest: 622f64edd5385530e71369fbe729f5b4b495c509e1679c4dfab045658cccf6a2
+    name: brigade-github-app
+    sources:
+    - https://github.com/brigadecore/brigade-github-app
+    urls:
+    - brigade-github-app-0.3.0.tgz
+    version: 0.3.0
+  - apiVersion: v1
+    appVersion: v0.1.0
+    created: "2019-06-04T21:11:56.546474719Z"
+    description: The Brigade GitHub App, an advanced gateway for GitHub
+    digest: 8e66a7e3d50ad104df6329023fffd8bfae7adf7197277cc43eff09110bbc4d86
+    name: brigade-github-app
+    sources:
+    - https://github.com/brigadecore/brigade-github-app
+    urls:
+    - brigade-github-app-0.2.0.tgz
+    version: 0.2.0
+  - apiVersion: v1
+    created: "2019-05-16T17:33:36.71720538Z"
+    description: The Brigade GitHub App, an advanced gateway for GitHub
+    digest: 6703be4fdc6b9ad511f9ab5295350312a5298fc6d73fa540b79c42fa2b3f7e2b
+    name: brigade-github-app
+    sources:
+    - https://github.com/brigadecore/brigade-github-app
+    urls:
+    - brigade-github-app-0.1.2.tgz
+    version: 0.1.2
+  - apiVersion: v1
+    created: "2019-02-25T20:27:50.755813644Z"
+    description: The Brigade GitHub App, an advanced gateway for GitHub
+    digest: 366e4247c99e0c4f484416c27bf3c6910d9c9f45a2cacf04a0adf4df98c468bf
+    name: brigade-github-app
+    urls:
+    - brigade-github-app-0.1.1.tgz
+    version: 0.1.1
+  brigade-github-oauth:
+  - apiVersion: v1
+    appVersion: v0.20.0
+    created: "2021-11-30T03:46:48.673269742Z"
+    deprecated: true
+    description: The legacy OAuth GitHub Gateway for Brigade
+    digest: a66ec72c540f6b26173c96d53c54309bd5ca330838f1ee5c9d2d4d4d12f4ba47
+    name: brigade-github-oauth
+    sources:
+    - https://github.com/brigadecore/github-gateway-oauth
+    urls:
+    - brigade-github-oauth-0.4.0.tgz
+    version: 0.4.0
+  - apiVersion: v1
+    appVersion: v0.20.0
+    created: "2019-11-25T17:26:21.455140626Z"
+    deprecated: true
+    description: The legacy OAuth GitHub Gateway for Brigade
+    digest: dd7e6ac7b13531f061d54342921234c56cacca70c10b5bbfe668abf70aef725b
+    name: brigade-github-oauth
+    sources:
+    - https://github.com/brigadecore/github-gateway-oauth
+    urls:
+    - brigade-github-oauth-0.3.0.tgz
+    version: 0.3.0
+  - apiVersion: v1
+    appVersion: v0.20.0
+    created: "2019-06-19T16:45:18.638510171Z"
+    deprecated: true
+    description: The legacy OAuth GitHub Gateway for Brigade
+    digest: 7ffd8f010a087c5b428a7eb9c85367851e0654d00f29d2a4f52959be2c5ccebe
+    name: brigade-github-oauth
+    sources:
+    - https://github.com/brigadecore/github-gateway-oauth
+    urls:
+    - brigade-github-oauth-0.2.0.tgz
+    version: 0.2.0
+  - apiVersion: v1
+    appVersion: v0.20.0
+    created: "2019-05-16T17:33:36.717541291Z"
+    deprecated: true
+    description: The legacy OAuth GitHub Gateway for Brigade
+    digest: f952909156cbc40594bc4754d8d6183dd3fdf46fefffc351c98a0d82cd4d4562
+    name: brigade-github-oauth
+    sources:
+    - https://github.com/brigadecore/github-gateway-oauth
+    urls:
+    - brigade-github-oauth-0.1.0.tgz
+    version: 0.1.0
+  brigade-k8s-gateway:
+  - apiVersion: v1
+    created: "2019-11-25T17:16:48.508284626Z"
+    description: A Helm chart for Kubernetes
+    digest: d5641259eed7cbccec080109ae7c45086db29a33ab2ab6b14a57ac9b5b241c18
+    name: brigade-k8s-gateway
+    urls:
+    - brigade-k8s-gateway-0.3.0.tgz
+    version: 0.3.0
+  - apiVersion: v1
+    created: "2019-05-16T17:33:36.717902003Z"
+    description: A Helm chart for Kubernetes
+    digest: 5622fd597abf88b323639845a5c101af0bdbbd5edfe2f4ffcf8591c38991eab8
+    name: brigade-k8s-gateway
+    urls:
+    - brigade-k8s-gateway-0.1.0.tgz
+    version: 0.1.0
+  brigade-project:
+  - apiVersion: v1
+    appVersion: v1.0.0
+    created: "2021-07-19T21:01:52.107468638Z"
+    description: Create a Brigade project
+    digest: 358165cdf9bfacf1f498a334d4d238cbd2e74609aee9d07d3466f74a5e8a1b7d
+    name: brigade-project
+    urls:
+    - brigade-project-1.1.0.tgz
+    version: 1.1.0
+  - apiVersion: v1
+    appVersion: v1.0.0
+    created: "2020-01-06T19:06:47.649018837Z"
+    description: Create a Brigade project
+    digest: 47f6f2e953d5d616f32991583058d4e49c09b2c5c6b1ebba858145df2233169d
+    name: brigade-project
+    urls:
+    - brigade-project-1.0.0.tgz
+    version: 1.0.0
+  - apiVersion: v1
+    appVersion: v0.20.0
+    created: "2019-02-25T20:27:50.770554046Z"
+    description: Create a Brigade project
+    digest: 8c126b8d6ae7d3bf1a590523e5492bb4fbf608fefd9e11d51a669b06c6fd4658
+    name: brigade-project
+    urls:
+    - brigade-project-0.20.0.tgz
+    version: 0.20.0
+  - apiVersion: v1
+    appVersion: v0.19.0
+    created: "2019-02-25T20:27:50.769316246Z"
+    description: Create a Brigade project
+    digest: 2498225132e1fac860dfd9d81c8bb4e4fff5a009aeb6e4821996e32e391e30ac
+    name: brigade-project
+    urls:
+    - brigade-project-0.19.3.tgz
+    version: 0.19.3
+  - apiVersion: v1
+    appVersion: v0.19.0
+    created: "2019-02-25T20:27:50.768622946Z"
+    description: Create a Brigade project
+    digest: 58288fee028743b4f0133c88cead0d61b4bd164f7c1a7a6553dafd10519b2e96
+    name: brigade-project
+    urls:
+    - brigade-project-0.19.2.tgz
+    version: 0.19.2
+  - apiVersion: v1
+    appVersion: v0.19.0
+    created: "2019-02-25T20:27:50.768143746Z"
+    description: Create a Brigade project
+    digest: c244c7d1c64c82ced672ae94ce211ce45048483916c5d885d95db89ee28c0691
+    name: brigade-project
+    urls:
+    - brigade-project-0.19.1.tgz
+    version: 0.19.1
+  - apiVersion: v1
+    appVersion: v0.19.0
+    created: "2019-02-25T20:27:50.767617246Z"
+    description: Create a Brigade project
+    digest: 85edaa7dbe42d412e2a5d2094934b99004faa5cacaf19c19a423ae03366c8e52
+    name: brigade-project
+    urls:
+    - brigade-project-0.19.0.tgz
+    version: 0.19.0
+  - apiVersion: v1
+    created: "2019-02-25T20:27:50.767202146Z"
+    description: Create a Brigade project
+    digest: e98cb2fcb51da05a431e04387a7669d3b2ee7591338644582751049918719a58
+    name: brigade-project
+    urls:
+    - brigade-project-0.18.0.tgz
+    version: 0.18.0
+  - apiVersion: v1
+    created: "2019-02-25T20:27:50.766821746Z"
+    description: Create a Brigade project
+    digest: 1bcbcae430561cd7be8981621261bb6c25d045038ca41d0df708fdb5704233a6
+    name: brigade-project
+    urls:
+    - brigade-project-0.17.0.tgz
+    version: 0.17.0
+  - apiVersion: v1
+    created: "2019-02-25T20:27:50.759989045Z"
+    description: Create a Brigade project
+    digest: 72737ce6ce8ac8f8c61694462cb2f9ba352a4bc580bed2ed453528e96a4f5a68
+    name: brigade-project
+    urls:
+    - brigade-project-0.16.0.tgz
+    version: 0.16.0
+  - apiVersion: v1
+    created: "2019-02-25T20:27:50.759692144Z"
+    description: Create a Brigade project
+    digest: 22ea07b9e93a148624483bb83dc877b956a190542444db4ad0ee95bcf70d5d70
+    name: brigade-project
+    urls:
+    - brigade-project-0.15.0.tgz
+    version: 0.15.0
+  - apiVersion: v1
+    created: "2019-02-25T20:27:50.759409744Z"
+    description: Create a Brigade project
+    digest: 047435955397ff1ae4a9987fa789ebc6ed6a1089bcc11301d27f15a5e3b52c31
+    name: brigade-project
+    urls:
+    - brigade-project-0.14.0.tgz
+    version: 0.14.0
+  - apiVersion: v1
+    created: "2019-02-25T20:27:50.759120644Z"
+    description: Create a Brigade project
+    digest: 3071801fa41efd910b682df60795db973127553f1d27802acc538a80a7db870a
+    name: brigade-project
+    urls:
+    - brigade-project-0.13.1.tgz
+    version: 0.13.1
+  - apiVersion: v1
+    created: "2019-02-25T20:27:50.758734644Z"
+    description: Create a Brigade project
+    digest: 19cf93b6a139f38d64f76d86e30866b8229c9687f77757355416c620288adf58
+    name: brigade-project
+    urls:
+    - brigade-project-0.13.0.tgz
+    version: 0.13.0
+  - apiVersion: v1
+    created: "2019-02-25T20:27:50.758497844Z"
+    description: Create a Brigade project
+    digest: 14f9ccbb3addb739efe873c7709571763a6d1b803e6c9b0377e59c928475e16d
+    name: brigade-project
+    urls:
+    - brigade-project-0.12.0.tgz
+    version: 0.12.0
+  - apiVersion: v1
+    created: "2019-02-25T20:27:50.758096144Z"
+    description: Create a Brigade project
+    digest: 9cefccdca47ce309cd0813aed9bd17cda27a3bbfa56b1634566e1a575e2c9e66
+    name: brigade-project
+    urls:
+    - brigade-project-0.11.0.tgz
+    version: 0.11.0
+  - apiVersion: v1
+    created: "2019-02-25T20:27:50.757841244Z"
+    description: Create a Brigade project
+    digest: 054a76ffb2fa1cb5aec3b55693905d60454bbd3971c7e7786734ae6190fa7db0
+    name: brigade-project
+    urls:
+    - brigade-project-0.10.0.tgz
+    version: 0.10.0
+  - apiVersion: v1
+    created: "2019-02-25T20:27:50.772255346Z"
+    description: Create a Brigade project
+    digest: 0dfad2f8d2291acfcdace0ad8daa3738a9e4e13f12cab20b29e26ee28fc09b44
+    name: brigade-project
+    urls:
+    - brigade-project-0.9.0.tgz
+    version: 0.9.0
+  - apiVersion: v1
+    created: "2019-02-25T20:27:50.772026446Z"
+    description: Create a Brigade project
+    digest: 6c2be2b1d3214c1b06cb18499b413647ac60701b6c12c868e8e857de28eb968b
+    name: brigade-project
+    urls:
+    - brigade-project-0.8.0.tgz
+    version: 0.8.0
+  - apiVersion: v1
+    created: "2019-02-25T20:27:50.771739146Z"
+    description: Create a Brigade project
+    digest: 042b85f0701d3a0083bc08527b67bf4828874a0726cfc5afc07e169eb1865258
+    name: brigade-project
+    urls:
+    - brigade-project-0.7.0.tgz
+    version: 0.7.0
+  - apiVersion: v1
+    created: "2019-02-25T20:27:50.771495946Z"
+    description: Create a Brigade project
+    digest: c3e3b65091ece3aec5f52df2a6625b95de8eaf4d47d327706671ec9d7afa015a
+    name: brigade-project
+    urls:
+    - brigade-project-0.6.0.tgz
+    version: 0.6.0
+  - apiVersion: v1
+    created: "2019-02-25T20:27:50.771255546Z"
+    description: Create a Brigade project
+    digest: bb59a0fee70f037973623f38c6bc40dccee0634f2672096f172b294583ce33d7
+    name: brigade-project
+    urls:
+    - brigade-project-0.5.0.tgz
+    version: 0.5.0
+  - apiVersion: v1
+    created: "2019-02-25T20:27:50.771034846Z"
+    description: Create a Brigade project
+    digest: bb5c51cb903c3b70602505fb7234afd18bb521398b1f0f1cd0b0b2811843522c
+    name: brigade-project
+    urls:
+    - brigade-project-0.4.0.tgz
+    version: 0.4.0
+  - apiVersion: v1
+    created: "2019-02-25T20:27:50.770804146Z"
+    description: Create a Brigade project
+    digest: ccd6d193fb012cd41d74ce1255dbce296acbc0f12af3099e5ac0d31985e26118
+    name: brigade-project
+    urls:
+    - brigade-project-0.3.0.tgz
+    version: 0.3.0
+  - apiVersion: v1
+    created: "2019-02-25T20:27:50.770155546Z"
+    description: Create an Brigade project
+    digest: 637d46ff4f147f8490806a49251a851aa8db3c2c181056f91191dd06d94d4f78
+    name: brigade-project
+    urls:
+    - brigade-project-0.2.0.tgz
+    version: 0.2.0
+  kashti:
+  - apiVersion: v1
+    appVersion: v0.4.0
+    created: "2021-11-30T03:25:16.23923292Z"
+    description: A Helm chart for Kubernetes
+    digest: 4f5ccd7a5758a36f3d7d86206aef553fc4b61a1277908fcd0275f8f0423b0f47
+    name: kashti
+    urls:
+    - kashti-0.7.0.tgz
+    version: 0.7.0
+  - apiVersion: v1
+    appVersion: v0.4.0
+    created: "2021-01-26T19:05:16.504516808Z"
+    description: A Helm chart for Kubernetes
+    digest: 3e397e596d49cb91a2e14389b29f04f1225e8c6e10babaed11d98bf6aa7737f6
+    name: kashti
+    urls:
+    - kashti-0.6.0.tgz
+    version: 0.6.0
+  - apiVersion: v1
+    appVersion: v0.4.0
+    created: "2019-11-25T17:28:33.36512922Z"
+    description: A Helm chart for Kubernetes
+    digest: bf32eeb34e2213da5735035c399b65b5a952b02f896ed8f0ffd0c5293c706934
+    name: kashti
+    urls:
+    - kashti-0.5.0.tgz
+    version: 0.5.0
+  - apiVersion: v1
+    appVersion: v0.4.0
+    created: "2019-11-18T18:45:02.583827435Z"
+    description: A Helm chart for Kubernetes
+    digest: f908cd168cf7f983bd4c110416de36c80f06157cedde3c8aa094a3c13d85f3e0
+    name: kashti
+    urls:
+    - kashti-0.4.1.tgz
+    version: 0.4.1
+  - apiVersion: v1
+    appVersion: v0.4.0
+    created: "2019-08-14T21:04:30.936550387Z"
+    description: A Helm chart for Kubernetes
+    digest: f07ce82af1d4666f9e898ea6a386e06580d2e8f44e9a83c37483fdf81eccb36c
+    name: kashti
+    urls:
+    - kashti-0.4.0.tgz
+    version: 0.4.0
+  - apiVersion: v1
+    appVersion: v0.3.0
+    created: "2019-07-30T17:31:52.098272054Z"
+    description: A Helm chart for Kubernetes
+    digest: ff5667f355a65927f767d878818b92e9938eb1f48c15118d400ccd51a0f8fdd6
+    name: kashti
+    urls:
+    - kashti-0.3.0.tgz
+    version: 0.3.0
+  - apiVersion: v1
+    created: "2019-05-16T17:33:36.71868263Z"
+    description: A Helm chart for Kubernetes
+    digest: 364b357852c7fa85e80c33431e63dfb9b9ba06426a10c19a1620becc96031f48
+    name: kashti
+    urls:
+    - kashti-0.1.1.tgz
+    version: 0.1.1
+  - apiVersion: v1
+    created: "2019-02-25T20:27:50.772523846Z"
+    description: A Helm chart for Kubernetes
+    digest: 695b20ffba1719137560cddb23ae6ffd129dc9357f0cf73fbe176fdd0d015e72
+    name: kashti
+    urls:
+    - kashti-0.1.0.tgz
+    version: 0.1.0
+generated: "2021-11-30T18:55:22.025723916Z"

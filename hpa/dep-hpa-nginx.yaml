@@ -1,0 +1,94 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: web-nginx
+  name: web-nginx
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: web-nginx
+  template:
+    metadata:
+      labels:
+        app: web-nginx
+    spec:
+      containers:
+      - image: nginx:latest
+        name: nginx
+        resources:
+          requests:
+            cpu: 100m
+            memory: 100Mi
+          limits:
+            cpu: 200m
+            memory: 200Mi
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: hpa
+spec:
+  scaleTargetRef: # 어느 리소스를 스케일 할 것인지
+    apiVersion: apps/v1
+    kind: Deployment
+    name: web-nginx
+  minReplicas: 2  # 최소 파드수 
+  maxReplicas: 8  # 최대 파드수
+  metrics:
+  - type: Resource
+    resource:
+      name: cpu #<< CPU 사용률을 기준으로 스케일
+      target:
+        type: Utilization  #메트릭 평가 방식 requests.cpu 대비 몇 % 사용 중인지 측정
+        averageUtilization: 2 # 전체 파드의 평균 cpu 사용률 목표값 % ~
+
+
+  behavior: #어떻게 스케일을 할 것인지 
+    scaleDown:
+    # Scale-In은 최소 60초 이상 조건 유지 시에만 작동
+      stabilizationWindowSeconds: 60
+    # 한 번에 최대 1개 또는 10%만 줄이도록 제한
+      policies:
+        - type: Pods
+          value: 1
+          periodSeconds: 60
+        - type: Percent
+          value: 10
+          periodSeconds: 60
+      # 둘 중 더 큰 값 기준으로 조정
+      selectPolicy: Max
+
+    scaleUp:
+      # Scale-Out은 즉시 가능
+      stabilizationWindowSeconds: 0
+      # 한 번에 최대 100% 또는 4개까지 확장 가능
+      policies:
+        - type: Percent
+          value: 100
+          periodSeconds: 60
+        - type: Pods
+          value: 4
+          periodSeconds: 60
+      # 둘 중 더 큰 값 기준으로 조정
+      selectPolicy: Max
+
+
+
+
+## 추가 설정 selectPolicy max 여러 정책이 있을 경우 가장 높은값 적용 ##
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: clusterip-service
+spec:
+  type: ClusterIP
+  clusterIP: 10.99.0.11
+  selector:
+    app: web-nginx
+  ports:
+  - protocol: TCP
+    port: 80
+    targetPort: 80

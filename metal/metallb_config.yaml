@@ -1,0 +1,45 @@
+---
+apiVersion: metallb.io/v1beta1
+kind: L2Advertisement
+metadata:
+  name: l2-node1
+  namespace: metallb-system
+spec:
+  ipAddressPools:
+    - my-ip-pool
+  nodeSelectors: # node host의 lan카드가 동일 할 경우 생략 가능
+    - matchLabels:
+        kubernetes.io/hostname: node1
+  interfaces:
+    - ens33
+
+---
+apiVersion: metallb.io/v1beta1
+kind: L2Advertisement
+metadata:
+  name: l2-node2
+  namespace: metallb-system
+spec:
+  ipAddressPools:
+    - my-ip-pool
+  nodeSelectors:
+    - matchLabels:
+        kubernetes.io/hostname: node2
+  interfaces:
+    - ens33
+
+---
+apiVersion: metallb.io/v1beta1
+kind: L2Advertisement
+metadata:
+  name: l2-node3
+  namespace: metallb-system
+spec:
+  ipAddressPools:
+    - my-ip-pool
+  nodeSelectors:
+    - matchLabels:
+        kubernetes.io/hostname: node3
+  interfaces:
+    - ens33
+

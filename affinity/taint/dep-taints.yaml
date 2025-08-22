@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: deployment-nginx
+  labels:
+    app: nginx
+    environment: stage
+spec:
+  replicas: 6
+  selector:
+    matchLabels:
+      app: pod-nginx
+  template:
+    metadata:
+      labels:
+        app: pod-nginx
+    spec:
+      containers:
+      - name: nginx
+        image: nginx
+        ports:
+        - containerPort: 80
+

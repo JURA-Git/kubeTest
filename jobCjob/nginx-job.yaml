@@ -1,0 +1,19 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: job-test
+spec:
+  completions: 4 #4번의 작업성공 후 만료
+  parallelism: 2 # 동시에 몇개실행
+  activeDeadlineSeconds: 60 #60초 이내에 작업만료 안되면 강제 종료
+  template:
+    spec:
+      containers:
+      - name: ubuntu
+        image: ubuntu
+        command: 
+        - /bin/bashdd
+        - -c
+        - date; echo 'hello'; sleep 30; echo Bye
+      restartPolicy: OnFailure #Never  컨테이너 종료후 다시 시작 x
+  backoffLimit: 8 # onfailue일때 몇번 더 실행 할꺼냐

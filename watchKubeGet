@@ -1,0 +1,13 @@
+watch -n 2 "clear && \
+echo '== Services ==' && \
+kubectl get svc -A -o wide | awk '\$1 == \"default\" || \$1 == \"metallb-system\" || \$1 == \"ingress-nginx\"' && \
+echo '' && \
+echo '== Namespaces ==' && \
+kubectl get namespace && \
+echo '' && \
+echo '== Hpa ==' && \
+kubectl get hpa && \
+echo '' && \
+echo '== Ingress ==' && \
+kubectl get ingress service-lb -n ingress-nginx"
+

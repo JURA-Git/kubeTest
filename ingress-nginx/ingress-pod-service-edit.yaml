@@ -1,0 +1,108 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-main
+  namespace: ingress-nginx
+  labels:
+    category: main
+spec:
+  containers:
+  - name: container
+    image: nginx:latest
+    ports:
+    - containerPort: 80
+      protocol: TCP
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: svc-main
+  namespace: ingress-nginx
+spec:
+  selector:
+    category: main
+  ports:
+  - port: 80
+---
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-shopping
+  namespace: ingress-nginx
+  labels:
+    category: shopping
+spec:
+  containers:
+  - name: container
+    image: nginx:latest
+    ports:
+    - containerPort: 80
+      protocol: TCP
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: svc-shopping
+  namespace: ingress-nginx
+spec:
+  selector:
+    category: shopping
+  ports:
+  - port: 80
+---
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-customer
+  namespace: ingress-nginx
+  labels:
+    category: customer
+spec:
+  containers:
+  - name: container
+    image: nginx:latest
+    ports:
+    - containerPort: 80
+      protocol: TCP
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: svc-customer
+  namespace: ingress-nginx
+spec:
+  selector:
+    category: customer
+  ports:
+  - port: 80
+---
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-order
+  namespace: ingress-nginx
+  labels:
+    category: order
+spec:
+  containers:
+  - name: container
+    image: nginx:latest
+    ports:
+    - containerPort: 80
+      protocol: TCP
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: svc-order
+  namespace: ingress-nginx
+spec:
+  selector:
+    category: order
+  ports:
+  - port: 80
+---
+

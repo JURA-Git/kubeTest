@@ -1,0 +1,3 @@
+watch -n 2 "clear && \
+echo '== Pods ==' && \
+kubectl get pods -A -o wide | awk '\$1 == \"default\" || \$1 == \"metallb-system\" || \$1 == \"ingress-nginx\" || \$1 == \"kube-system\"'"

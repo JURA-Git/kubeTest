@@ -1,0 +1,27 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx
+spec:
+  affinity:
+    nodeAffinity:
+      preferredDuringSchedulingIgnoredDuringExecution:
+      - weight: 2
+        preference:
+          matchExpressions:
+          - key: preferredkey
+            operator: In
+            values:
+              - worknodereqkey2
+      - weight: 3
+        preference:
+          matchExpressions:
+          - key: preferredkey
+            operator: In
+            values:
+              - worknodereqkey3
+
+  containers:
+  - name: nginx
+    image: nginx
+    imagePullPolicy: IfNotPresent
